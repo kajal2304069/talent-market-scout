@@ -1,0 +1,317 @@
+{
+  "role": "Data Analyst",
+  "location": "Bangalore",
+  "generated_on": "2026-12-12",
+  "summary": "Data Analyst in Bangalore: 100 relevant, de-duplicated postings analysed for Data Analyst in Bangalore (the API reports about 240 matching ads in total). Pay and skill findings are listed below.",
+  "insights": [
+    {
+      "statement": "100 relevant, de-duplicated postings analysed for Data Analyst in Bangalore (the API reports about 240 matching ads in total).",
+      "confidence": "High",
+      "evidence_postings": 100,
+      "fact_id": "F1"
+    },
+    {
+      "statement": "47% of dated postings were published in the last 14 days; median posting age is 15.5 days.",
+      "confidence": "High",
+      "evidence_postings": 100,
+      "fact_id": "F2"
+    },
+    {
+      "statement": "Top hiring employers: Hooli (9), Cyberdyne Systems (8), Soylent (8), Wayne Enterprises (8), Umbrella (8). The top 3 account for 25% of postings.",
+      "confidence": "High",
+      "evidence_postings": 100,
+      "fact_id": "F3"
+    },
+    {
+      "statement": "54% of postings (54 of 100) disclose a real, non-estimated salary.",
+      "confidence": "High",
+      "evidence_postings": 100,
+      "fact_id": "F4"
+    },
+    {
+      "statement": "Median annual pay is INR 1,532,750; the middle 50% earn INR 1,107,750 to INR 1,971,400 (from 53 postings with disclosed pay).",
+      "confidence": "High",
+      "evidence_postings": 53,
+      "fact_id": "F5"
+    },
+    {
+      "statement": "PostgreSQL is requested in 72 of 100 postings (72%).",
+      "confidence": "High",
+      "evidence_postings": 72,
+      "fact_id": "F6"
+    },
+    {
+      "statement": "Communication is requested in 54 of 100 postings (54%).",
+      "confidence": "High",
+      "evidence_postings": 54,
+      "fact_id": "F7"
+    },
+    {
+      "statement": "Stakeholder Management is requested in 50 of 100 postings (50%).",
+      "confidence": "High",
+      "evidence_postings": 50,
+      "fact_id": "F8"
+    }
+  ],
+  "recommendations": {
+    "suggested_title": "Data Analyst",
+    "salary_band": {
+      "currency": "INR",
+      "period": "year",
+      "low": 1107750,
+      "median": 1532750,
+      "high": 1971400,
+      "basis_postings": 53
+    },
+    "salary_note": null,
+    "top_skills": [
+      "PostgreSQL",
+      "Communication",
+      "Stakeholder Management",
+      "Power BI",
+      "Looker",
+      "Python",
+      "SQL",
+      "Statistics"
+    ]
+  },
+  "hiring_outlook": {
+    "rating": "Competitive",
+    "reason": "100 postings from many employers (top 3 hold 25%): many firms chase the same profile."
+  },
+  "run_notes": {
+    "questions_and_answers": [],
+    "postings_fetched": 100,
+    "postings_analysed": 100,
+    "duplicates_removed": 8,
+    "search_retries": 0,
+    "batches": 1,
+    "assumptions": [],
+    "warnings": [
+      "1 implausible salary value(s) were dropped as outliers."
+    ],
+    "data_source": "MOCK: synthetic data, NOT real postings"
+  },
+  "metrics": {
+    "demand": {
+      "n_postings": 100,
+      "n_with_date": 100,
+      "median_age_days": 15.5,
+      "share_last_7d": 0.32,
+      "share_last_14d": 0.47,
+      "share_last_30d": 1.0,
+      "n_employers": 23,
+      "top_employers": [
+        {
+          "employer": "Hooli",
+          "postings": 9
+        },
+        {
+          "employer": "Cyberdyne Systems",
+          "postings": 8
+        },
+        {
+          "employer": "Soylent",
+          "postings": 8
+        },
+        {
+          "employer": "Wayne Enterprises",
+          "postings": 8
+        },
+        {
+          "employer": "Umbrella",
+          "postings": 8
+        },
+        {
+          "employer": "Stark Industries",
+          "postings": 7
+        },
+        {
+          "employer": "Acme Analytics",
+          "postings": 7
+        },
+        {
+          "employer": "Initech",
+          "postings": 6
+        },
+        {
+          "employer": "Globex",
+          "postings": 5
+        },
+        {
+          "employer": "Tyrell",
+          "postings": 4
+        }
+      ],
+      "top3_employer_share": 0.25
+    },
+    "salary": {
+      "currency": "INR",
+      "period": "year",
+      "n_postings": 100,
+      "n_disclosing": 54,
+      "disclosure_share": 0.54,
+      "n_outliers_dropped": 1,
+      "median": 1532750,
+      "p25": 1107750,
+      "p75": 1971400,
+      "min": 43680,
+      "max": 2351550,
+      "n_used": 53
+    },
+    "skills": [
+      {
+        "skill": "PostgreSQL",
+        "postings": 72,
+        "share": 0.72
+      },
+      {
+        "skill": "Communication",
+        "postings": 54,
+        "share": 0.54
+      },
+      {
+        "skill": "Stakeholder Management",
+        "postings": 50,
+        "share": 0.5
+      },
+      {
+        "skill": "Power BI",
+        "postings": 50,
+        "share": 0.5
+      },
+      {
+        "skill": "Looker",
+        "postings": 48,
+        "share": 0.48
+      },
+      {
+        "skill": "Python",
+        "postings": 48,
+        "share": 0.48
+      },
+      {
+        "skill": "SQL",
+        "postings": 47,
+        "share": 0.47
+      },
+      {
+        "skill": "Statistics",
+        "postings": 47,
+        "share": 0.47
+      },
+      {
+        "skill": "Excel",
+        "postings": 44,
+        "share": 0.44
+      },
+      {
+        "skill": "Tableau",
+        "postings": 40,
+        "share": 0.4
+      }
+    ],
+    "common_titles": [
+      {
+        "title": "Data Analyst",
+        "postings": 38
+      },
+      {
+        "title": "Business Data Analyst",
+        "postings": 34
+      },
+      {
+        "title": "Senior Business Data Analyst",
+        "postings": 7
+      },
+      {
+        "title": "Junior Business Data Analyst",
+        "postings": 5
+      },
+      {
+        "title": "Senior Data Analyst",
+        "postings": 4
+      }
+    ],
+    "facts": [
+      {
+        "id": "F1",
+        "text": "100 relevant, de-duplicated postings analysed for Data Analyst in Bangalore (the API reports about 240 matching ads in total).",
+        "n_postings": 100,
+        "confidence": "High"
+      },
+      {
+        "id": "F2",
+        "text": "47% of dated postings were published in the last 14 days; median posting age is 15.5 days.",
+        "n_postings": 100,
+        "confidence": "High"
+      },
+      {
+        "id": "F3",
+        "text": "Top hiring employers: Hooli (9), Cyberdyne Systems (8), Soylent (8), Wayne Enterprises (8), Umbrella (8). The top 3 account for 25% of postings.",
+        "n_postings": 100,
+        "confidence": "High"
+      },
+      {
+        "id": "F4",
+        "text": "54% of postings (54 of 100) disclose a real, non-estimated salary.",
+        "n_postings": 100,
+        "confidence": "High"
+      },
+      {
+        "id": "F5",
+        "text": "Median annual pay is INR 1,532,750; the middle 50% earn INR 1,107,750 to INR 1,971,400 (from 53 postings with disclosed pay).",
+        "n_postings": 53,
+        "confidence": "High"
+      },
+      {
+        "id": "F6",
+        "text": "PostgreSQL is requested in 72 of 100 postings (72%).",
+        "n_postings": 72,
+        "confidence": "High"
+      },
+      {
+        "id": "F7",
+        "text": "Communication is requested in 54 of 100 postings (54%).",
+        "n_postings": 54,
+        "confidence": "High"
+      },
+      {
+        "id": "F8",
+        "text": "Stakeholder Management is requested in 50 of 100 postings (50%).",
+        "n_postings": 50,
+        "confidence": "High"
+      },
+      {
+        "id": "F9",
+        "text": "Power BI is requested in 50 of 100 postings (50%).",
+        "n_postings": 50,
+        "confidence": "High"
+      },
+      {
+        "id": "F10",
+        "text": "Looker is requested in 48 of 100 postings (48%).",
+        "n_postings": 48,
+        "confidence": "High"
+      },
+      {
+        "id": "F11",
+        "text": "Python is requested in 48 of 100 postings (48%).",
+        "n_postings": 48,
+        "confidence": "High"
+      },
+      {
+        "id": "F12",
+        "text": "SQL is requested in 47 of 100 postings (47%).",
+        "n_postings": 47,
+        "confidence": "High"
+      },
+      {
+        "id": "F13",
+        "text": "Statistics is requested in 47 of 100 postings (47%).",
+        "n_postings": 47,
+        "confidence": "High"
+      }
+    ]
+  }
+}

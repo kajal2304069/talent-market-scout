@@ -1,0 +1,336 @@
+{
+  "role": "Software engineer",
+  "location": "Austin",
+  "generated_on": "2026-12-12",
+  "summary": "Software engineer in Austin: 100 relevant, de-duplicated postings analysed for Software engineer in Austin (the API reports about 520 matching ads in total). Pay and skill findings are listed below.",
+  "insights": [
+    {
+      "statement": "100 relevant, de-duplicated postings analysed for Software engineer in Austin (the API reports about 520 matching ads in total).",
+      "confidence": "High",
+      "evidence_postings": 100,
+      "fact_id": "F1"
+    },
+    {
+      "statement": "43% of dated postings were published in the last 14 days; median posting age is 17 days.",
+      "confidence": "High",
+      "evidence_postings": 100,
+      "fact_id": "F2"
+    },
+    {
+      "statement": "Top hiring employers: Pied Piper (11), Stark Industries (9), Initech (9), Hooli (8), Umbrella (7). The top 3 account for 29% of postings.",
+      "confidence": "High",
+      "evidence_postings": 100,
+      "fact_id": "F3"
+    },
+    {
+      "statement": "51% of postings (51 of 100) disclose a real, non-estimated salary.",
+      "confidence": "High",
+      "evidence_postings": 100,
+      "fact_id": "F4"
+    },
+    {
+      "statement": "Median annual pay is USD 112,200; the middle 50% earn USD 83,488 to USD 128,138 (from 50 postings with disclosed pay).",
+      "confidence": "High",
+      "evidence_postings": 50,
+      "fact_id": "F5"
+    },
+    {
+      "statement": "PostgreSQL is requested in 59 of 100 postings (59%).",
+      "confidence": "High",
+      "evidence_postings": 59,
+      "fact_id": "F6"
+    },
+    {
+      "statement": "Kubernetes is requested in 55 of 100 postings (55%).",
+      "confidence": "High",
+      "evidence_postings": 55,
+      "fact_id": "F7"
+    },
+    {
+      "statement": "Python is requested in 39 of 100 postings (39%).",
+      "confidence": "High",
+      "evidence_postings": 39,
+      "fact_id": "F8"
+    }
+  ],
+  "recommendations": {
+    "suggested_title": "Software Engineer",
+    "salary_band": {
+      "currency": "USD",
+      "period": "year",
+      "low": 83488,
+      "median": 112200,
+      "high": 128138,
+      "basis_postings": 50
+    },
+    "salary_note": null,
+    "top_skills": [
+      "PostgreSQL",
+      "Kubernetes",
+      "Python",
+      "Node.js",
+      "TypeScript",
+      "Docker",
+      "AWS",
+      "JavaScript"
+    ]
+  },
+  "hiring_outlook": {
+    "rating": "Competitive",
+    "reason": "100 postings from many employers (top 3 hold 29%): many firms chase the same profile."
+  },
+  "run_notes": {
+    "questions_and_answers": [
+      {
+        "question": "Which kind of engineer (e.g. software, civil, mechanical, data)?",
+        "answer": "Software engineer"
+      },
+      {
+        "question": "For Texas, should I search the whole region or one specific city? Which city/location?",
+        "answer": "Austin"
+      }
+    ],
+    "postings_fetched": 100,
+    "postings_analysed": 100,
+    "duplicates_removed": 8,
+    "search_retries": 0,
+    "batches": 1,
+    "assumptions": [],
+    "warnings": [
+      "1 implausible salary value(s) were dropped as outliers."
+    ],
+    "data_source": "MOCK: synthetic data, NOT real postings"
+  },
+  "metrics": {
+    "demand": {
+      "n_postings": 100,
+      "n_with_date": 100,
+      "median_age_days": 17.0,
+      "share_last_7d": 0.21,
+      "share_last_14d": 0.43,
+      "share_last_30d": 1.0,
+      "n_employers": 21,
+      "top_employers": [
+        {
+          "employer": "Pied Piper",
+          "postings": 11
+        },
+        {
+          "employer": "Stark Industries",
+          "postings": 9
+        },
+        {
+          "employer": "Initech",
+          "postings": 9
+        },
+        {
+          "employer": "Hooli",
+          "postings": 8
+        },
+        {
+          "employer": "Umbrella",
+          "postings": 7
+        },
+        {
+          "employer": "Wayne Enterprises",
+          "postings": 7
+        },
+        {
+          "employer": "Soylent",
+          "postings": 6
+        },
+        {
+          "employer": "Vandelay Industries",
+          "postings": 5
+        },
+        {
+          "employer": "Acme Analytics",
+          "postings": 5
+        },
+        {
+          "employer": "Tyrell",
+          "postings": 4
+        }
+      ],
+      "top3_employer_share": 0.29
+    },
+    "salary": {
+      "currency": "USD",
+      "period": "year",
+      "n_postings": 100,
+      "n_disclosing": 51,
+      "disclosure_share": 0.51,
+      "n_outliers_dropped": 1,
+      "median": 112200,
+      "p25": 83488,
+      "p75": 128138,
+      "min": 63100,
+      "max": 145900,
+      "n_used": 50
+    },
+    "skills": [
+      {
+        "skill": "PostgreSQL",
+        "postings": 59,
+        "share": 0.59
+      },
+      {
+        "skill": "Kubernetes",
+        "postings": 55,
+        "share": 0.55
+      },
+      {
+        "skill": "Python",
+        "postings": 39,
+        "share": 0.39
+      },
+      {
+        "skill": "Node.js",
+        "postings": 36,
+        "share": 0.36
+      },
+      {
+        "skill": "TypeScript",
+        "postings": 35,
+        "share": 0.35
+      },
+      {
+        "skill": "Docker",
+        "postings": 33,
+        "share": 0.33
+      },
+      {
+        "skill": "AWS",
+        "postings": 32,
+        "share": 0.32
+      },
+      {
+        "skill": "JavaScript",
+        "postings": 32,
+        "share": 0.32
+      },
+      {
+        "skill": "React",
+        "postings": 32,
+        "share": 0.32
+      },
+      {
+        "skill": "Java",
+        "postings": 31,
+        "share": 0.31
+      },
+      {
+        "skill": "CI/CD",
+        "postings": 30,
+        "share": 0.3
+      },
+      {
+        "skill": "REST APIs",
+        "postings": 28,
+        "share": 0.28
+      }
+    ],
+    "common_titles": [
+      {
+        "title": "Software Engineer",
+        "postings": 37
+      },
+      {
+        "title": "Software Developer",
+        "postings": 33
+      },
+      {
+        "title": "Junior Software Developer",
+        "postings": 6
+      },
+      {
+        "title": "Lead Software Developer",
+        "postings": 6
+      },
+      {
+        "title": "Lead Software Engineer",
+        "postings": 5
+      }
+    ],
+    "facts": [
+      {
+        "id": "F1",
+        "text": "100 relevant, de-duplicated postings analysed for Software engineer in Austin (the API reports about 520 matching ads in total).",
+        "n_postings": 100,
+        "confidence": "High"
+      },
+      {
+        "id": "F2",
+        "text": "43% of dated postings were published in the last 14 days; median posting age is 17 days.",
+        "n_postings": 100,
+        "confidence": "High"
+      },
+      {
+        "id": "F3",
+        "text": "Top hiring employers: Pied Piper (11), Stark Industries (9), Initech (9), Hooli (8), Umbrella (7). The top 3 account for 29% of postings.",
+        "n_postings": 100,
+        "confidence": "High"
+      },
+      {
+        "id": "F4",
+        "text": "51% of postings (51 of 100) disclose a real, non-estimated salary.",
+        "n_postings": 100,
+        "confidence": "High"
+      },
+      {
+        "id": "F5",
+        "text": "Median annual pay is USD 112,200; the middle 50% earn USD 83,488 to USD 128,138 (from 50 postings with disclosed pay).",
+        "n_postings": 50,
+        "confidence": "High"
+      },
+      {
+        "id": "F6",
+        "text": "PostgreSQL is requested in 59 of 100 postings (59%).",
+        "n_postings": 59,
+        "confidence": "High"
+      },
+      {
+        "id": "F7",
+        "text": "Kubernetes is requested in 55 of 100 postings (55%).",
+        "n_postings": 55,
+        "confidence": "High"
+      },
+      {
+        "id": "F8",
+        "text": "Python is requested in 39 of 100 postings (39%).",
+        "n_postings": 39,
+        "confidence": "High"
+      },
+      {
+        "id": "F9",
+        "text": "Node.js is requested in 36 of 100 postings (36%).",
+        "n_postings": 36,
+        "confidence": "High"
+      },
+      {
+        "id": "F10",
+        "text": "TypeScript is requested in 35 of 100 postings (35%).",
+        "n_postings": 35,
+        "confidence": "High"
+      },
+      {
+        "id": "F11",
+        "text": "Docker is requested in 33 of 100 postings (33%).",
+        "n_postings": 33,
+        "confidence": "High"
+      },
+      {
+        "id": "F12",
+        "text": "AWS is requested in 32 of 100 postings (32%).",
+        "n_postings": 32,
+        "confidence": "High"
+      },
+      {
+        "id": "F13",
+        "text": "JavaScript is requested in 32 of 100 postings (32%).",
+        "n_postings": 32,
+        "confidence": "High"
+      }
+    ]
+  }
+}

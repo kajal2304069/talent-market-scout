@@ -1,0 +1,22 @@
+{
+  "pauses": [
+    {
+      "type": "clarify",
+      "round": 1,
+      "questions": [
+        "Which kind of engineer (e.g. software, civil, mechanical, data)?",
+        "For Texas, should I search the whole region or one specific city? Which city/location?"
+      ]
+    }
+  ],
+  "answers_recorded": [
+    {
+      "question": "Which kind of engineer (e.g. software, civil, mechanical, data)?",
+      "answer": "Software engineer"
+    },
+    {
+      "question": "For Texas, should I search the whole region or one specific city? Which city/location?",
+      "answer": "Austin"
+    }
+  ]
+}
