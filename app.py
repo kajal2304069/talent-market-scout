@@ -1,12 +1,15 @@
+"""Streamlit UI: run the agent, answer its clarifying questions, optionally approve the search plan.
+
+    streamlit run app.py
+"""
 import json
 import os
 import uuid
 
 import streamlit as st
-import streamlit.components.v1 as components
 from langgraph.types import Command
 
-from talent_scout.config import env_status, get_settings
+from talent_scout.config import get_settings
 from talent_scout.graph import build_graph
 from talent_scout.memory import load_store, save_store
 from talent_scout.preflight import preflight
@@ -46,8 +49,6 @@ with st.sidebar:
         st.warning("Mock mode: all postings are synthetic. Do not treat the numbers as real market data.")
     elif not has_live_keys():
         st.error("Set your LLM key and ADZUNA_APP_ID / ADZUNA_APP_KEY in .env, or switch on mock mode.")
-    st.caption(f"Settings: provider **{get_settings().provider}**, model **{get_settings().model}**")
-    st.caption(env_status())
     if st.button("Start over"):
         for k in ("thread_id", "pending", "result", "error"):
             ss[k] = None
@@ -55,7 +56,12 @@ with st.sidebar:
 
 graph, store = get_graph(mock)
 
-components.html(HERO, height=300)
+# st.iframe replaces the deprecated st.components.v1.html (older Streamlit versions fall back to it)
+if hasattr(st, "iframe"):
+    st.iframe(HERO, height=300)
+else:
+    import streamlit.components.v1 as components
+    components.html(HERO, height=300)
 st.markdown('<div class="hint">On a phone, open the menu at the top left for settings and mock mode.</div>', unsafe_allow_html=True)
 
 
@@ -147,3 +153,4 @@ if ss.result:
         with st.expander("Agent log (searches, retries, plan history)"):
             st.code("\n".join(res.get("fetch_log", [])) or "(none)")
             st.json(res.get("plan_history", []))
+
