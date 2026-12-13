@@ -307,7 +307,12 @@ class Nodes:
         try:
             out = structured_call(self.models, BatchSkills, msgs, validator=check)
             return [i.model_dump() for i in out.items if i.id in ids]
-        except StructuredOutputError:
+        except StructuredOutputError as exc:
+            if exc.rate_limited:
+                warnings.append(f"Skill extraction was skipped for {len(postings)} postings because the model's "
+                                f"quota was exceeded; they count toward demand and pay but not toward skills. "
+                                f"Wait a minute and re-run, or use a model with a higher quota.")
+                return []
             if depth < 2 and len(postings) > 8:  # smaller prompts are more reliable: split and retry halves
                 mid = len(postings) // 2
                 return (self._extract(postings[:mid], role, warnings, depth + 1)
